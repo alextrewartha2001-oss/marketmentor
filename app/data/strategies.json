@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "s1",
+    "name": "Golden Cross",
+    "market": "Stocks",
+    "timeframe": "Daily / Weekly",
+    "difficulty": "Beginner",
+    "chartType": "crossover",
+    "scottTeaser": "This was the first signal I ever learned to trust — when the big averages cross, everyone pays attention.",
+    "scottExplanation": "So a Golden Cross is about as simple as it gets. You put two moving averages on your chart (a moving average is just the average price over the last X days, drawn as a smooth line). One is fast, the 50-day. One is slow, the 200-day.\n\nWhen the fast line climbs up through the slow line, that's your Golden Cross. It's the market quietly telling you the trend has turned upward. The big funds watch this exact thing, so it becomes a bit of a self-fulfilling prophecy.\n\nIt's slow, and honestly that's the whole point. You won't catch the bottom — and I've long made my peace with that. You're buying confirmation, not a hunch. That suits a lot of beginners just fine.",
+    "rules": [
+      "Add a 50-day and a 200-day moving average to your chart. Most platforms do it in two clicks.",
+      "Wait for the 50-day line to cross up and over the 200-day line. That's your green light.",
+      "Enter on the close of the day the cross happens, not halfway through the candle.",
+      "Plan your exit for when the 50-day crosses back below the 200-day (that one's called a Death Cross)."
+    ],
+    "scottTip": "Don't jump the gun while the lines are just touching. Let the day finish. A cross that's still there at the close is worth ten that wobble around during the day.",
+    "quizCards": [
+      {
+        "question": "What two moving averages make up the classic Golden Cross?",
+        "answer": "The 50-day and the 200-day. The fast 50 crossing up over the slow 200 is the whole signal — nothing fancier than that."
+      },
+      {
+        "question": "Why do I keep saying the Golden Cross is slow on purpose?",
+        "answer": "Because it waits for proof. You miss the exact bottom, sure, but you're buying a trend that's already shown its hand. Slower, but steadier."
+      },
+      {
+        "question": "What's the opposite signal called?",
+        "answer": "A Death Cross — the 50 dropping back below the 200. Scary name, but really it's just your exit reminder."
+      }
+    ]
+  },
+  {
+    "id": "s2",
+    "name": "London Breakout",
+    "market": "Forex",
+    "timeframe": "5-min / 15-min",
+    "difficulty": "Intermediate",
+    "chartType": "breakout",
+    "scottTeaser": "My go-to for a slow Monday morning — the London open wakes the market right up.",
+    "scottExplanation": "Here's the deal. While Europe sleeps, the currency market kind of drifts sideways. It goes quiet and bunches up into a tight little range (a range just means price bouncing between a floor and a ceiling).\n\nThen London opens, the big banks switch their screens on, and boom — price often punches out of that quiet range with real force. We're trying to ride that first burst.\n\nYou mark the high and low of the quiet pre-London hours. When price breaks cleanly out of one side, you go with it. Simple idea, but I'll be honest — it takes a bit of practice to time.",
+    "rules": [
+      "Mark the high and low of the quiet hours just before London opens (roughly 7am UK time).",
+      "Wait for a candle to close clearly outside that range — above the high or below the low.",
+      "Enter in the direction of the break and put your stop just back inside the range.",
+      "Aim to be done by mid-morning. This is a quick play, not an all-day sit."
+    ],
+    "scottTip": "Skip it on big news days. If a major announcement is landing at the same time, the 'breakout' is often just a fake-out, and you'll get whipsawed (that's price snapping both ways and stopping you out).",
+    "quizCards": [
+      {
+        "question": "Why does the London open create breakouts so often?",
+        "answer": "Because the big banks come online and dump real volume into a market that was sitting quiet. All that fresh money shoves price out of its overnight range."
+      },
+      {
+        "question": "What exactly am I marking before the London open?",
+        "answer": "The high and the low of the quiet pre-London hours. Those two lines become your trigger levels — break one with conviction and you go."
+      },
+      {
+        "question": "When should I leave this one alone?",
+        "answer": "On heavy news days. A big announcement can fake the breakout and snap you straight back out. No shame in sitting on your hands."
+      }
+    ]
+  },
+  {
+    "id": "s3",
+    "name": "Support and Resistance Bounce",
+    "market": "All",
+    "timeframe": "Any timeframe",
+    "difficulty": "Beginner",
+    "chartType": "range",
+    "scottTeaser": "If you only ever learn one thing from me, make it this. Everything else builds on it.",
+    "scottExplanation": "Support and resistance are the bread and butter of everything I do. Support is a price floor — a level where buyers keep stepping in and pushing price back up. Resistance is the ceiling — where sellers keep showing up and knocking it down.\n\nThe bounce play is exactly what it sounds like. Price drops to a floor that's held before, and you bet it holds again. Or it rises to a ceiling and you bet it gets rejected.\n\nIt works because traders have memory. People remember the price where they bought or sold last time, and they tend to do it again. That's it. No magic.",
+    "rules": [
+      "Find a level price has clearly touched and bounced off at least twice. Two touches minimum.",
+      "Wait for price to come back to that level — don't chase it in the middle of nowhere.",
+      "Look for a sign it's holding (a candle that pokes the level then closes back away from it).",
+      "Enter on the bounce, stop just on the other side of the level in case it breaks."
+    ],
+    "scottTip": "Treat these levels as zones, not laser-thin lines. Price will often overshoot a touch before bouncing. Give it a little breathing room or you'll get stopped out right before the move you called.",
+    "quizCards": [
+      {
+        "question": "In plain English, what's the difference between support and resistance?",
+        "answer": "Support is the floor where buyers keep stepping in. Resistance is the ceiling where sellers keep showing up. Floor holds you up, ceiling caps you off."
+      },
+      {
+        "question": "Why does a bounce level actually work?",
+        "answer": "Memory. Traders remember where they bought or sold last time and pile in again at the same spot. Enough people doing that makes the level real."
+      },
+      {
+        "question": "Why do I tell you to treat levels as zones, not lines?",
+        "answer": "Because price loves to overshoot by a hair before it turns. A thin line gets you stopped out early. A zone gives the trade room to breathe."
+      }
+    ]
+  },
+  {
+    "id": "s4",
+    "name": "RSI Momentum",
+    "market": "Stocks",
+    "timeframe": "15-min / 1-hour",
+    "difficulty": "Beginner",
+    "chartType": "momentum",
+    "scottTeaser": "One little gauge that tells you when a stock's running hot or stone cold. I check it constantly.",
+    "scottExplanation": "RSI stands for Relative Strength Index, but forget the fancy name. Picture a speedometer for price that runs from 0 to 100. It tells you how hard a move has been pushing lately.\n\nOver 70 and the thing is 'overbought' — it's run hot and might need a breather. Under 30 and it's 'oversold' — beaten down, maybe due for a bounce. The momentum play is riding the meaty middle while RSI is strong and climbing.\n\nI like it because it puts a number on something that's otherwise just a gut feel. Beginners find that reassuring, and so do I some days.",
+    "rules": [
+      "Add the RSI indicator (it sits in a little box under your chart, set to 14 by default).",
+      "For longs, look for RSI pushing up through 50 with price agreeing — that's momentum building.",
+      "Stay in while RSI holds above 50 and keeps trending up.",
+      "Start thinking about the exit when RSI stalls above 70 and rolls over."
+    ],
+    "scottTip": "Overbought does not mean 'sell right now'. In a strong trend RSI can sit above 70 for ages. Use it as a heads-up to tighten your stop, not a panic button.",
+    "quizCards": [
+      {
+        "question": "What's RSI in plain terms, and what range does it run on?",
+        "answer": "It's a speedometer for price momentum, running 0 to 100. High means the move's been pushing hard lately, low means it's been weak."
+      },
+      {
+        "question": "What do 70 and 30 signal?",
+        "answer": "Over 70 is overbought — run hot, maybe needs a rest. Under 30 is oversold — beaten down, maybe due a bounce. They're heads-ups, not orders."
+      },
+      {
+        "question": "Why shouldn't I sell the second RSI hits 70?",
+        "answer": "Because in a strong trend it can camp above 70 for ages. Selling on the first touch leaves loads on the table. Tighten your stop instead."
+      }
+    ]
+  },
+  {
+    "id": "s5",
+    "name": "Fibonacci Retracement",
+    "market": "Forex",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Intermediate",
+    "chartType": "retracement",
+    "scottTeaser": "Sounds like maths homework, I know. Stick with me — it's basically a 'where will the pullback stop?' tool.",
+    "scottExplanation": "Right, the scary name first. Fibonacci retracement is just a set of horizontal lines you draw to guess where a pullback might end. A pullback (or retracement) is when price takes a breather and moves against the trend for a bit before carrying on.\n\nYou stretch the tool from the start of a move to the end, and it auto-draws lines at 38.2%, 50% and 61.8%. Those percentages are where price often pauses and bounces before resuming the trend.\n\nIs it mystical market geometry? Nah. It's a popular tool, so enough traders watch those levels that they tend to matter. Self-fulfilling again — you'll hear me say that a lot.",
+    "rules": [
+      "Spot a clear move up (or down) — a clean trending leg with a start and an end.",
+      "Drag the Fib tool from the start of that move to the end.",
+      "Watch the 38.2%, 50% and 61.8% lines as likely spots for the pullback to stall.",
+      "Enter when price bounces off one of those levels back in the trend's direction, stop just beyond it."
+    ],
+    "scottTip": "The 61.8% level is the one I respect most. If price slices straight through it, the original trend is probably done — don't keep forcing the trade just because you drew a pretty line.",
+    "quizCards": [
+      {
+        "question": "What is a Fib retracement actually trying to tell me?",
+        "answer": "Where a pullback is likely to run out of steam. It draws lines at the percentages where price tends to pause before the trend picks back up."
+      },
+      {
+        "question": "What are the three key Fib levels?",
+        "answer": "38.2%, 50% and 61.8%. You drag the tool across a move and watch those lines as likely turning points for the pullback."
+      },
+      {
+        "question": "Why do I treat 61.8% as the line in the sand?",
+        "answer": "Because if price blows clean through it, the move has probably given up the ghost. Past 61.8% I stop trusting the original trend."
+      }
+    ]
+  },
+  {
+    "id": "s6",
+    "name": "Bull Flag Breakout",
+    "market": "Stocks",
+    "timeframe": "5-min / 15-min",
+    "difficulty": "Intermediate",
+    "chartType": "breakout",
+    "scottTeaser": "Once you spot a bull flag you'll see them everywhere. It's a runner catching its breath.",
+    "scottExplanation": "A bull flag is one of my favourite shapes because it tells a little story. Price rockets up hard — that's the flagpole. Then it drifts sideways or gently down in a tidy little channel — that's the flag.\n\nWhat's happening? The buyers who ran it up are just pausing. Catching their breath. The flag is that quiet, orderly pause before they often have another go and push price higher.\n\nYou wait for price to break up out of the flag, and you go with it, aiming for roughly another flagpole's worth of move. Clean, logical, repeatable.",
+    "rules": [
+      "Find a sharp, strong move up — that's your flagpole.",
+      "Look for a calm, slightly downward drift right after it. Tidy is good. That's the flag.",
+      "Enter when price breaks up out of the top of the flag.",
+      "Measure the flagpole's height and use it as a rough target for the next leg."
+    ],
+    "scottTip": "The tighter and calmer the flag, the better the breakout usually is. If the pause looks messy and wild, the buyers aren't really in control — I'll often skip those.",
+    "quizCards": [
+      {
+        "question": "What are the two parts of a bull flag?",
+        "answer": "The flagpole — a sharp move up — and the flag — the calm little drift sideways or down right after it. Pole then pause."
+      },
+      {
+        "question": "What's actually happening during the flag part?",
+        "answer": "The buyers who ran it up are just resting. The orderly pause is them catching their breath before they often have another push higher."
+      },
+      {
+        "question": "How do I set a target on this one?",
+        "answer": "Measure the flagpole's height and project roughly that same distance up from the breakout. A rough guide, not a guarantee — but a handy one."
+      }
+    ]
+  },
+  {
+    "id": "s7",
+    "name": "Moving Average Crossover",
+    "market": "All",
+    "timeframe": "1-hour / Daily",
+    "difficulty": "Beginner",
+    "chartType": "crossover",
+    "scottTeaser": "The training-wheels version of trend trading. Two lines, one decision. Lovely.",
+    "scottExplanation": "This is the everyday cousin of the Golden Cross, and it works on anything — forex, stocks, crypto, you name it. You pick two moving averages, one faster and one slower. I usually start beginners on a 9 and a 21.\n\nWhen the fast line crosses up over the slow line, that's a nudge to think long (betting price rises). When it crosses down, think short, or just get out. The lines are smoothing the noise so you can see the trend underneath.\n\nIt's not going to make you a genius. But it keeps you on the right side of the trend most of the time, and for a beginner that's half the battle.",
+    "rules": [
+      "Put a fast and a slow moving average on the chart — a 9 and a 21 is a solid starting pair.",
+      "Go long when the fast line crosses up through the slow line.",
+      "Exit or flip when the fast line crosses back down through the slow line.",
+      "Only take crosses that line up with the bigger trend. Don't fight the daily chart on a whim."
+    ],
+    "scottTip": "This strategy hates sideways markets. When price is going nowhere, the lines tangle and you'll get chopped up by false crosses. Save it for when something's actually trending.",
+    "quizCards": [
+      {
+        "question": "What does a fast line crossing up over a slow line suggest?",
+        "answer": "Momentum's turning up — a nudge to think long. The fast average reacting quicker than the slow one is your early hint the trend's shifting."
+      },
+      {
+        "question": "What kind of market wrecks this strategy?",
+        "answer": "A sideways, going-nowhere market. The lines keep tangling and crossing, handing you false signal after false signal. Save it for a real trend."
+      },
+      {
+        "question": "Why bother with moving averages at all?",
+        "answer": "They smooth out the jumpy noise so the underlying trend shows through. You're trading the calm line, not every twitchy little candle."
+      }
+    ]
+  },
+  {
+    "id": "s8",
+    "name": "Bollinger Band Bounce",
+    "market": "Forex",
+    "timeframe": "15-min / 1-hour",
+    "difficulty": "Intermediate",
+    "chartType": "range",
+    "scottTeaser": "Think of it as a rubber band around price. Stretch it too far and it tends to snap back.",
+    "scottExplanation": "Bollinger Bands are two lines that wrap above and below price, with a moving average running down the middle. The bands automatically widen when the market's wild and squeeze in tight when it's calm. Clever bit of kit, and one of my favourites to show a beginner.\n\nThe bounce play assumes price usually hangs around the middle. When it stretches all the way out and pokes the upper band, it's gone a bit far and often snaps back toward the middle. Same the other way at the lower band.\n\nBig warning though — this is a range tool. It shines when price is bouncing in a channel and it'll burn you in a strong trend, where price can ride one band the whole way.",
+    "rules": [
+      "Add Bollinger Bands (the default 20-period setting is fine to learn on).",
+      "Only use this when price is ranging sideways, not trending hard.",
+      "Look to buy when price tags the lower band and shows a hint of turning back up.",
+      "Target the middle band as your first exit. Don't get greedy reaching for the far side."
+    ],
+    "scottTip": "When the bands squeeze in really tight, don't fall asleep — that calm usually comes right before a big breakout. A squeeze is the market loading up, not settling down.",
+    "quizCards": [
+      {
+        "question": "What makes Bollinger Bands expand and contract?",
+        "answer": "Volatility. They widen when the market's wild and squeeze tight when it's calm. The bands breathe with how much price is moving around."
+      },
+      {
+        "question": "When does the bounce play get me in trouble?",
+        "answer": "In a strong trend. Price can ride one band the whole way and your 'it'll snap back' bet just bleeds. This is a ranging-market tool, full stop."
+      },
+      {
+        "question": "What's a tight band squeeze hinting at?",
+        "answer": "A breakout brewing. That unusual calm is the market coiling up. Don't doze off — the big move often comes right after the quiet."
+      }
+    ]
+  },
+  {
+    "id": "s9",
+    "name": "Pullback to Moving Average",
+    "market": "Stocks",
+    "timeframe": "1-hour / Daily",
+    "difficulty": "Beginner",
+    "chartType": "retracement",
+    "scottTeaser": "Don't chase a runaway stock. Wait for it to come back and tap the line. Patience pays here.",
+    "scottExplanation": "When a stock's trending up nicely, beginners panic and buy at the top, terrified of missing out. Don't. There's a calmer way in.\n\nIn a healthy uptrend, price tends to drift back down and 'tap' a moving average before bouncing and carrying on up. That average acts like a moving floor. So instead of chasing, you wait by the floor for price to come to you.\n\nIt's a patience game. You're letting the crowd's fear of missing out hand you a better price. I love a strategy that rewards sitting on your hands.",
+    "rules": [
+      "Confirm a clear uptrend first — higher highs and higher lows, price above the average.",
+      "Pick a moving average that price respects (the 20 or 50 are popular).",
+      "Wait for price to pull back and touch that average. Let it come to you.",
+      "Enter when it bounces off the average back up, stop just below it."
+    ],
+    "scottTip": "The first pullback after a fresh breakout is usually the cleanest and safest entry. The later ones get sloppier as the trend ages. Best fruit's on the first branch.",
+    "quizCards": [
+      {
+        "question": "Why shouldn't I just buy a stock that's ripping higher?",
+        "answer": "Because you're paying the top price out of pure FOMO. Wait for the pullback to the average instead — let price come back to you at a better spot."
+      },
+      {
+        "question": "What role does the moving average play in an uptrend?",
+        "answer": "It acts like a moving floor. Price tends to drift down, tap it, and bounce. So you wait by the floor instead of chasing price up high."
+      },
+      {
+        "question": "Which pullback is usually the cleanest?",
+        "answer": "The first one after a fresh breakout. The trend's young and strong. Later pullbacks get sloppier as the move tires out."
+      }
+    ]
+  },
+  {
+    "id": "s10",
+    "name": "Trend Following",
+    "market": "All",
+    "timeframe": "4-hour / Daily",
+    "difficulty": "Beginner",
+    "chartType": "momentum",
+    "scottTeaser": "The oldest trick in the book and still the best. The trend is your mate — stop fighting it.",
+    "scottExplanation": "Trend following is the whole game boiled down to one rule: figure out which way the market's heading and go that way. Up means you look for buys. Down means you look for sells. That's the spine of everything I do.\n\nBeginners constantly try to be heroes and call the top or bottom, picking fights with a market that's clearly moving. Don't be a hero. Spot the direction, hop on, and stay on until it genuinely turns.\n\nThe magic is in the staying. Most folks bail the second they're in profit and miss the big move. Riding a trend properly is a skill — give yourself time to learn it.",
+    "rules": [
+      "Zoom out and decide the trend: higher highs means up, lower lows means down.",
+      "Only take trades in that direction. No picking fights with the market.",
+      "Enter on a small pause or pullback rather than chasing the candle.",
+      "Trail your stop behind price and let the winner run as far as it wants."
+    ],
+    "scottTip": "Your biggest enemy here isn't a bad entry, it's itchy fingers taking profit too early. Decide your exit rule before you get in, then sit on your hands and follow it.",
+    "quizCards": [
+      {
+        "question": "What's the one-line summary of trend following?",
+        "answer": "Work out which way the market's going and go that way. Up, look for buys. Down, look for sells. Stop trying to outsmart the obvious."
+      },
+      {
+        "question": "Why do beginners blow this one?",
+        "answer": "They try to be heroes and call the exact top or bottom, fighting a market that's clearly moving. The market doesn't care about your hunch."
+      },
+      {
+        "question": "Where's the real skill in trend following?",
+        "answer": "In staying. Most people grab a tiny profit and miss the big run. Holding a winner without flinching is the part that takes real practice."
+      }
+    ]
+  },
+  {
+    "id": "s11",
+    "name": "MACD Crossover",
+    "market": "Indices",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Intermediate",
+    "chartType": "crossover",
+    "scottTeaser": "Two wiggly lines and a histogram. Looks busy, but it's just momentum with a nice picture.",
+    "scottExplanation": "MACD (say it 'mac-dee') is a momentum tool that lives in a box under your chart. It's got two lines — the MACD line and a signal line — plus little bars called a histogram that show the gap between them.\n\nThe classic play is the crossover. When the faster MACD line crosses up over the slower signal line, momentum's turning up. When it crosses down, momentum's fading. The histogram just makes that handover easier to see at a glance.\n\nIt looks more complicated than it is, but I promise it isn't. Strip away the jargon and it's the same crossover idea you already know, dressed up with a bit more detail about how strong the move is.",
+    "rules": [
+      "Add the MACD indicator with its default settings — no need to tinker early on.",
+      "Go long when the MACD line crosses up over the signal line.",
+      "Lean bearish when the MACD line crosses down under the signal line.",
+      "Trust the cross more when it happens with the histogram bars growing, not shrinking."
+    ],
+    "scottTip": "Crosses that happen near the zero line, after price has been flat, are the weakest. The ones with real oomph come when the histogram is already expanding. Wait for some weight behind the move.",
+    "quizCards": [
+      {
+        "question": "What are the two lines in MACD?",
+        "answer": "The MACD line and the signal line. When the faster MACD line crosses the slower signal line, that handover is your momentum cue."
+      },
+      {
+        "question": "What's the histogram actually showing?",
+        "answer": "The gap between the two lines. Growing bars mean momentum's building, shrinking bars mean it's fading. It's a quick visual of the crossover's strength."
+      },
+      {
+        "question": "Which MACD crosses are the weakest?",
+        "answer": "The limp ones near the zero line after price has gone flat. No weight behind them. I wait for the histogram to already be expanding."
+      }
+    ]
+  },
+  {
+    "id": "s12",
+    "name": "Opening Range Breakout",
+    "market": "Stocks",
+    "timeframe": "5-min (first 30 min)",
+    "difficulty": "Intermediate",
+    "chartType": "breakout",
+    "scottTeaser": "The first half hour after the bell sets the tone for the whole day. I let it draw me a map.",
+    "scottExplanation": "When the stock market opens there's a flurry — overnight orders pile in and price thrashes around finding its feet. That first burst, usually the opening 30 minutes, carves out a high and a low. That's your opening range.\n\nThe idea is to wait, not trade the chaos. You let that range form, then take the break: if price pushes above the opening high, you go long; below the opening low, you go short. The range becomes the day's launchpad.\n\nIt's popular with day traders because it gives you a clean plan early and then you can get on with your day. Structure beats guessing every time — that's a hill I'll happily die on.",
+    "rules": [
+      "Don't trade the opening bell itself. Let the first 30 minutes play out.",
+      "Mark the high and the low of that opening range.",
+      "Go long on a clean break above the high, short on a clean break below the low.",
+      "Set your stop on the opposite side of the range and size the trade so a fake-out won't hurt."
+    ],
+    "scottTip": "A wide, frantic opening range means a jumpy day — trade it smaller. A tight opening range often coils up for a cleaner, stronger break. Let the range's mood set your risk.",
+    "quizCards": [
+      {
+        "question": "What is the opening range?",
+        "answer": "The high and low carved out in the first chunk of the session, usually 30 minutes. All that opening-bell chaos draws you a box to trade off."
+      },
+      {
+        "question": "Why wait instead of trading the open?",
+        "answer": "Because the opening bell is pure noise — orders thrashing around finding a price. Let the range form first, then trade the clean break out of it."
+      },
+      {
+        "question": "What does a wide opening range tell me about the day?",
+        "answer": "It's going to be jumpy, so trade smaller. A tight range often coils into a cleaner break. The range's size is a mood ring for the session."
+      }
+    ]
+  },
+  {
+    "id": "s13",
+    "name": "RSI Range Reversal",
+    "market": "Crypto",
+    "timeframe": "15-min / 1-hour",
+    "difficulty": "Beginner",
+    "chartType": "range",
+    "scottTeaser": "Crypto loves to overdo it. This one waits for the panic and fades it. Calmly.",
+    "scottExplanation": "Crypto is emotional. It pumps too hard and dumps too hard, because the crowd swings between greed and fear with no chill. That over-reaction is exactly what I'm hunting.\n\nWe use RSI (that 0-to-100 momentum gauge) inside a sideways range. When RSI dives under 30 down near the bottom of the range, the panic's probably overcooked, and we look to buy. When RSI spikes over 70 up near the top, the hype's overdone, and we look to sell.\n\nYou're basically being the calm one in a room full of headless chickens. It feels uncomfortable, and that discomfort is usually the sign you're doing it right.",
+    "rules": [
+      "Confirm price is ranging sideways first — clear floor, clear ceiling.",
+      "Add RSI and watch for it diving below 30 near the floor, or spiking above 70 near the ceiling.",
+      "Buy the oversold dip near support, sell the overbought pop near resistance.",
+      "Keep stops tight just outside the range — if the range breaks, you're wrong, get out."
+    ],
+    "scottTip": "Only fade the extremes when the range is holding. The moment price breaks out of the range for real, this flips from a great strategy to a great way to lose money. Respect the break.",
+    "quizCards": [
+      {
+        "question": "Why does this strategy suit crypto so well?",
+        "answer": "Because crypto over-reacts. The crowd swings from greed to fear with no chill, so it pumps and dumps too far — handing you nice extremes to fade."
+      },
+      {
+        "question": "What RSI readings am I fading in a range?",
+        "answer": "Below 30 near the floor I'm looking to buy, above 70 near the ceiling I'm looking to sell. Overcooked panic and overcooked hype."
+      },
+      {
+        "question": "What single event makes me drop this strategy instantly?",
+        "answer": "A real breakout. Once price leaves the range, fading the extremes goes from smart to suicidal. The range holding is the whole assumption."
+      }
+    ]
+  },
+  {
+    "id": "s14",
+    "name": "Trendline Retest",
+    "market": "Crypto",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Intermediate",
+    "chartType": "retracement",
+    "scottTeaser": "Draw one good line and the market will keep coming back to shake its hand. Weird, but it works.",
+    "scottExplanation": "A trendline is just a diagonal line you draw connecting a series of higher lows in an uptrend (or lower highs in a downtrend). It's the slope of the trend, sketched by hand.\n\nThe neat thing is price keeps coming back to touch that line and bouncing off it, like it's checking in. The retest play is to wait for price to drift back down to your trendline and enter when it bounces, riding the next leg of the trend.\n\nThe skill, and the bit I really care about, is drawing a line that's actually meaningful — touching at least two or three points. Any clown can draw a line that fits; a good one earns its keep by getting respected again and again.",
+    "rules": [
+      "Draw a trendline connecting at least two higher lows in an uptrend (or lower highs in a downtrend).",
+      "The more times price has respected the line, the more you can trust it.",
+      "Wait for price to pull back and retest the line rather than chasing mid-move.",
+      "Enter on the bounce off the line, stop just on the other side of it."
+    ],
+    "scottTip": "If you have to twist and force the line to make it touch, it's not a real trendline — you're just seeing what you want to see. A genuine line is obvious. Don't talk yourself into a bad one.",
+    "quizCards": [
+      {
+        "question": "What is a trendline, simply put?",
+        "answer": "A diagonal line connecting higher lows in an uptrend, or lower highs in a downtrend. It's just the slope of the trend, sketched by hand."
+      },
+      {
+        "question": "What's the retest entry?",
+        "answer": "You wait for price to drift back and touch the trendline, then enter on the bounce. The line acts like a moving level price keeps checking in with."
+      },
+      {
+        "question": "How do I know if my trendline is any good?",
+        "answer": "It gets respected at two or three points without you forcing it. If you're twisting the line to make it fit, you're kidding yourself — bin it."
+      }
+    ]
+  },
+  {
+    "id": "s15",
+    "name": "ADX Trend Strength",
+    "market": "Indices",
+    "timeframe": "4-hour / Daily",
+    "difficulty": "Intermediate",
+    "chartType": "momentum",
+    "scottTeaser": "This one doesn't tell you which way — it tells you whether the trend's even worth trading.",
+    "scottExplanation": "ADX is a bit different. Most indicators try to tell you direction. ADX doesn't care about direction at all — it only measures strength. It's a single line, 0 to 100, answering one question: is this trend strong or weak?\n\nUnder 20, the trend's feeble and the market's basically drifting — bad time for trend strategies. Over 25 and rising, there's real power behind the move, and your trend-following tools come alive.\n\nI treat ADX as a filter, not a trigger. It doesn't get me into trades. It tells me whether the conditions are right for my other strategies to work. Massively underrated little tool.",
+    "rules": [
+      "Add ADX (default 14) — it's the single line, ignore the extra ones for now.",
+      "When ADX is under 20, assume the market's drifting and ease off trend trades.",
+      "When ADX is over 25 and climbing, treat the trend as strong and worth following.",
+      "Pair it with a direction tool — ADX tells you 'how strong', not 'which way'."
+    ],
+    "scottTip": "Use ADX as a green light, not an entry. Its real job is keeping you out of dead, choppy markets where trend strategies get chewed up. Sometimes the best trade is no trade.",
+    "quizCards": [
+      {
+        "question": "What does ADX measure that other indicators don't?",
+        "answer": "Strength, not direction. It's a single line answering one thing — is this trend powerful or feeble? It won't tell you up or down."
+      },
+      {
+        "question": "What do readings under 20 and over 25 mean?",
+        "answer": "Under 20, the trend's weak and price is drifting — ease off. Over 25 and rising, there's real power behind the move and trend tools come alive."
+      },
+      {
+        "question": "Why do I call ADX a filter, not a trigger?",
+        "answer": "Because it doesn't get me into trades — it tells me whether conditions even suit my other strategies. Its best move is keeping me out of dead markets."
+      }
+    ]
+  },
+  {
+    "id": "s16",
+    "name": "EMA Ribbon Crossover",
+    "market": "Crypto",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Intermediate",
+    "chartType": "crossover",
+    "scottTeaser": "Stack a few averages and they start to look like a ribbon. When it fans out, something's moving.",
+    "scottExplanation": "An EMA ribbon is just several moving averages stacked on the chart at once — say a 5, 10, 20 and 50. EMA means exponential moving average, which is a fancy way of saying it reacts a bit faster to recent price. Together they make a flowing ribbon — I reckon they're rather pretty, actually.\n\nWhen the ribbon is tangled and flat, the market's undecided — leave it. When the ribbon fans out cleanly with the fast ones on top, that's a strong, confirmed uptrend. Fanned out with the fast ones on the bottom, strong downtrend.\n\nIt's a crossover idea with extra confirmation baked in. Instead of trusting one cross, you're waiting for the whole stack to agree. More patience, fewer false alarms.",
+    "rules": [
+      "Stack several EMAs on the chart — a 5, 10, 20 and 50 is a clean starting set.",
+      "Stay out while the ribbon is tangled and flat. That's an undecided market.",
+      "Go long when the ribbon fans out with the fast EMAs stacked on top.",
+      "Consider exiting when the ribbon tangles back up — the trend's losing its grip."
+    ],
+    "scottTip": "The expanding moment, when the ribbon goes from knotted to fanning out, is the sweet spot. Once it's been fanned for ages, you're late to the party — the easy money's already gone.",
+    "quizCards": [
+      {
+        "question": "What is an EMA ribbon?",
+        "answer": "Several moving averages stacked together — like a 5, 10, 20 and 50 — flowing as one ribbon. EMA just means it reacts a touch faster to recent price."
+      },
+      {
+        "question": "What does a tangled, flat ribbon tell me?",
+        "answer": "The market's undecided — leave it alone. You want the ribbon fanned out cleanly, fast ones on top for an uptrend, before you commit."
+      },
+      {
+        "question": "When's the best moment to act on the ribbon?",
+        "answer": "The instant it goes from knotted to fanning out. Once it's been fanned for ages you're late and the easy money's already been made."
+      }
+    ]
+  },
+  {
+    "id": "s17",
+    "name": "Triangle Breakout",
+    "market": "Crypto",
+    "timeframe": "4-hour / Daily",
+    "difficulty": "Intermediate",
+    "chartType": "breakout",
+    "scottTeaser": "Price squeezes into a corner like a coiled spring. Then it pops. I just wait for the pop.",
+    "scottExplanation": "A triangle forms when price keeps making smaller and smaller swings, squeezing into a tighter and tighter range. Draw a line across the highs and a line across the lows and they converge into a triangle shape. It's a pressure cooker, and I love watching one build.\n\nWhat it really shows is buyers and sellers reaching a standoff, coiling up tighter and tighter. That tension has to release eventually, and when it does, price tends to burst out of the triangle with a real move.\n\nWe don't guess which way. We wait for the break, then trade in whatever direction price pops. The squeeze tells you a move is coming; the break tells you which way to go.",
+    "rules": [
+      "Spot price making smaller swings, with converging trendlines forming a triangle.",
+      "Don't pre-guess the direction — wait for a candle to close clearly outside the triangle.",
+      "Enter in the direction of that break.",
+      "Measure the fat part of the triangle as a rough target for the move."
+    ],
+    "scottTip": "The cleanest breaks usually come about two-thirds of the way into the triangle, not right at the pointy tip. By the tip the energy's often fizzled and the break can be weak. Earlier is livelier.",
+    "quizCards": [
+      {
+        "question": "What's a triangle actually showing on the chart?",
+        "answer": "Price squeezing into smaller and smaller swings — buyers and sellers in a tightening standoff. It's a pressure cooker building toward a release."
+      },
+      {
+        "question": "How do I trade the triangle without guessing direction?",
+        "answer": "You wait. Let a candle close clearly outside the triangle, then trade whichever way it popped. The break picks the direction for you."
+      },
+      {
+        "question": "Where in the triangle are the best breaks?",
+        "answer": "Around two-thirds of the way in, not at the pointy tip. By the tip the energy's fizzled. Earlier breaks tend to have more life in them."
+      }
+    ]
+  },
+  {
+    "id": "s18",
+    "name": "Double Bottom Reversal",
+    "market": "Forex",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Intermediate",
+    "chartType": "range",
+    "scottTeaser": "Price tests the floor twice, can't break it, and gives up trying to go down. That's your cue.",
+    "scottExplanation": "A double bottom looks like a big letter W. Price falls to a low, bounces up a bit, falls back down to roughly that same low again — and this time it can't break through. Two failed attempts at the floor.\n\nThat second failure is the story. The sellers gave it two good shoves and the floor held both times. They're out of ideas. Often that's when the buyers take over and price reverses upward for real.\n\nThe confirmation comes when price breaks above the little peak in the middle of the W. That break is the market admitting the downtrend's over. Wait for it — don't anticipate. I've been burned jumping early, so learn from me.",
+    "rules": [
+      "Find two clear lows at roughly the same price, with a bounce between them — the W shape.",
+      "Mark the peak in the middle of the W. That's your trigger level.",
+      "Wait for price to break up above that middle peak before entering.",
+      "Stop goes below the double bottom. If price breaks back under, the pattern failed."
+    ],
+    "scottTip": "The second bottom landing slightly higher than the first is a quiet bonus — it means sellers couldn't even reach the old low. That subtle higher low often makes for a stronger reversal.",
+    "quizCards": [
+      {
+        "question": "What does a double bottom look like and mean?",
+        "answer": "A big W. Price hits a low, bounces, hits roughly the same low again and can't break it. Two failed shoves at the floor — sellers are out of ideas."
+      },
+      {
+        "question": "What confirms the double bottom?",
+        "answer": "Price breaking up above the middle peak of the W. That break is the market admitting the downtrend's done. Wait for it — don't jump early."
+      },
+      {
+        "question": "Why's a slightly higher second bottom a good sign?",
+        "answer": "It means sellers couldn't even drag price back to the old low. That subtle higher low shows them weakening and often makes the reversal stronger."
+      }
+    ]
+  },
+  {
+    "id": "s19",
+    "name": "Buy the Dip",
+    "market": "Stocks",
+    "timeframe": "Daily",
+    "difficulty": "Beginner",
+    "chartType": "retracement",
+    "scottTeaser": "You've heard the phrase a hundred times. Let me show you how to do it without catching a falling knife.",
+    "scottExplanation": "Everyone says 'buy the dip', and I cringe a bit, because most people do it wrong and grab a stock that's actually collapsing. The trick is buying a dip inside an uptrend, not a full-on crash.\n\nSo first you need a genuine, healthy uptrend — a stock making higher highs over weeks or months. Then you wait for a normal pullback, a temporary dip of maybe 5 to 10 percent, and buy while the bigger trend is still clearly intact.\n\nThe difference between buying a dip and catching a falling knife is the trend. A dip is a pause in a healthy climb. A knife is a stock whose whole story has broken. Know which one you're looking at before you reach for it.",
+    "rules": [
+      "Start with a stock in a clear, established uptrend — higher highs over time.",
+      "Wait for a modest pullback, not a freefall. A normal breather, not a breakdown.",
+      "Check the trend is still intact — price still above its key longer-term average.",
+      "Buy into the dip, and have a stop in case it turns out to be the start of something worse."
+    ],
+    "scottTip": "Ask yourself one question before buying any dip: has anything actually broken, or is this just normal wobble? If the bigger trend and the story are still fine, it's a dip. If the story's changed, that's a knife — hands off.",
+    "quizCards": [
+      {
+        "question": "What's the difference between a dip and a falling knife?",
+        "answer": "The trend. A dip is a pause inside a healthy climb. A knife is a stock whose whole story has broken. Same red candle, totally different beast."
+      },
+      {
+        "question": "What do I need to see before buying any dip?",
+        "answer": "A genuine, established uptrend first — higher highs over weeks. No uptrend, no dip to buy. You're just guessing a bottom otherwise."
+      },
+      {
+        "question": "What's the one question to ask before buying a dip?",
+        "answer": "Has anything actually broken, or is this just normal wobble? Story still intact, it's a dip. Story changed, it's a knife — keep your hands off."
+      }
+    ]
+  },
+  {
+    "id": "s20",
+    "name": "Parabolic SAR Trend",
+    "market": "Forex",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Intermediate",
+    "chartType": "momentum",
+    "scottTeaser": "Little dots that trail along under price like breadcrumbs. When they flip sides, so do you.",
+    "scottExplanation": "Parabolic SAR puts a series of little dots on your chart. In an uptrend the dots sit just below price, trailing along underneath. In a downtrend they hop above price. SAR stands for 'stop and reverse', which tells you exactly how to use it.\n\nWhile the dots are below price, the trend's up and you stay long. The moment the dots flip to above price, that's the signal the trend may have turned, and you exit or flip short.\n\nIt's brilliant as a trailing stop because the dots automatically creep closer to price as the trend matures, locking in more of your gains. It basically manages the trade for you, which beginners really appreciate — and honestly, so do I some days.",
+    "rules": [
+      "Add Parabolic SAR — you'll see the trail of dots appear above or below price.",
+      "Stay long while the dots are below price.",
+      "Exit or flip when the dots jump to above price.",
+      "Use the dots as a built-in trailing stop, riding the trend until they flip."
+    ],
+    "scottTip": "SAR is fantastic in a smooth trend and a nightmare in a choppy, sideways market, where the dots flip back and forth and bleed you dry. Pair it with something like ADX so you only use it when there's a real trend.",
+    "quizCards": [
+      {
+        "question": "What do the SAR dots tell me by their position?",
+        "answer": "Dots below price means uptrend, stay long. Dots above price means the trend may have flipped — exit or go short. Position is everything."
+      },
+      {
+        "question": "What does SAR stand for and why does it matter?",
+        "answer": "Stop and reverse. It literally tells you the plan — ride the trend, and when the dots flip sides, stop the trade and consider reversing."
+      },
+      {
+        "question": "Where does SAR fall apart?",
+        "answer": "Choppy, sideways markets. The dots flip back and forth and bleed you dry on whipsaws. Only let it loose when there's a genuine trend running."
+      }
+    ]
+  },
+  {
+    "id": "s21",
+    "name": "Stochastic Crossover",
+    "market": "Forex",
+    "timeframe": "15-min / 1-hour",
+    "difficulty": "Intermediate",
+    "chartType": "crossover",
+    "scottTeaser": "Two quick lines that cross when a move's about to turn. Great for timing entries down to the wire.",
+    "scottExplanation": "The Stochastic (don't worry about the name) is another momentum gauge that runs 0 to 100, but it's twitchier than RSI, which makes it handy for timing. It's got two lines, a fast one called %K and a slower one called %D.\n\nThe play is the crossover near the extremes. Down in oversold territory under 20, when the fast line crosses up over the slow one, that's a buy nudge. Up in overbought territory over 80, when the fast line crosses down, that's a sell nudge.\n\nIt fires a lot of signals, so I only really trust the ones happening at the extremes, in the direction of the bigger trend. Used loosely it's noise. Used selectively it's a sharp little timing tool.",
+    "rules": [
+      "Add the Stochastic indicator and note its two lines, %K and %D.",
+      "Only act on crosses happening below 20 (oversold) or above 80 (overbought).",
+      "Buy when the fast line crosses up over the slow one down in oversold territory.",
+      "Filter every signal through the bigger trend — take buys in uptrends, sells in downtrends."
+    ],
+    "scottTip": "Ignore crosses that happen in the boring middle of the range, around 50. They're just noise. The signals worth your money happen out at the extremes where price has stretched too far.",
+    "quizCards": [
+      {
+        "question": "How is the Stochastic different from RSI?",
+        "answer": "Same idea, a 0-to-100 momentum gauge, but the Stochastic is twitchier and has two lines. That extra sensitivity makes it handy for fine-tuning your timing."
+      },
+      {
+        "question": "Which Stochastic crosses do I actually trust?",
+        "answer": "Only the ones at the extremes — below 20 or above 80 — and in line with the bigger trend. Crosses in the middle around 50 are just noise."
+      },
+      {
+        "question": "What's the buy signal in detail?",
+        "answer": "Down in oversold territory under 20, the fast %K line crossing up over the slower %D line. That handover at the extreme is your timing nudge."
+      }
+    ]
+  },
+  {
+    "id": "s22",
+    "name": "Donchian Channel Breakout",
+    "market": "Indices",
+    "timeframe": "4-hour / Daily",
+    "difficulty": "Intermediate",
+    "chartType": "breakout",
+    "scottTeaser": "This is the strategy the old-school 'Turtle Traders' got rich on. Dead simple, properly powerful.",
+    "scottExplanation": "A Donchian Channel just draws a line across the highest high and the lowest low of the last X periods — say the last 20 days. Two lines, a ceiling and a floor, that automatically track the recent range.\n\nThe breakout rule is beautifully blunt. If price pushes above the highest high of the last 20 days, you buy. If it drops below the lowest low, you sell. You're literally trading new highs and new lows.\n\nThere's a famous story here — a group called the Turtle Traders were taught a version of this in the 80s and made fortunes. The lesson, and one I keep relearning? A simple rule, followed with discipline, beats a clever rule you ignore half the time.",
+    "rules": [
+      "Add a Donchian Channel, commonly set to the last 20 periods.",
+      "Buy when price breaks above the upper line — a fresh 20-period high.",
+      "Sell or go short when price breaks below the lower line — a fresh 20-period low.",
+      "Trail your exit using a shorter channel, like the 10-period low, to lock in trend gains."
+    ],
+    "scottTip": "The hard part isn't the rule, it's the discipline. You'll take some losers in choppy patches, and your brain will scream at you to skip the next signal. Take it anyway. The big winners are random — miss one and you miss the whole edge.",
+    "quizCards": [
+      {
+        "question": "What does a Donchian Channel draw?",
+        "answer": "Two lines — the highest high and lowest low of the last X periods, say 20 days. A ceiling and floor that auto-track the recent range."
+      },
+      {
+        "question": "What's the blunt breakout rule?",
+        "answer": "Price above the highest high of the last 20 periods, you buy. Below the lowest low, you sell. You're literally trading fresh highs and lows."
+      },
+      {
+        "question": "What's the real lesson from the Turtle Traders?",
+        "answer": "A simple rule followed with discipline beats a clever rule you ignore. They got rich not on genius but on actually taking every signal."
+      }
+    ]
+  },
+  {
+    "id": "s23",
+    "name": "Pivot Point Bounce",
+    "market": "Indices",
+    "timeframe": "5-min / 15-min",
+    "difficulty": "Intermediate",
+    "chartType": "range",
+    "scottTeaser": "The market quietly agrees on a few key levels each day. Pivots are how the pros find them.",
+    "scottExplanation": "Pivot points are levels your platform calculates automatically from yesterday's high, low and close. You get a central pivot and a few support and resistance lines above and below it. Day traders, especially on indices, watch these like hawks — and so do I.\n\nThe bounce play treats them like ready-made support and resistance. Price drifts down to a pivot support level and you look to buy the bounce; it rises to a pivot resistance and you look to sell. The central pivot acts as the day's fair-value line.\n\nWhy do they work? Because so many traders use the exact same formula, everyone's looking at the same lines. It's the self-fulfilling thing again — the levels matter because everyone agreed they matter.",
+    "rules": [
+      "Turn on the pivot points indicator — it draws the levels from yesterday's range automatically.",
+      "Watch how price behaves around the central pivot to gauge the day's mood.",
+      "Look to buy bounces off pivot support, sell rejections at pivot resistance.",
+      "Keep stops tight just beyond the level — if it slices through, the bounce isn't happening."
+    ],
+    "scottTip": "Whether price is above or below the central pivot tells you the day's bias in one glance. Above it, lean toward buying the dips. Below it, lean toward selling the rallies. Let the central line pick your side.",
+    "quizCards": [
+      {
+        "question": "Where do pivot points come from?",
+        "answer": "Your platform calculates them automatically from yesterday's high, low and close. You get a central pivot plus support and resistance lines around it."
+      },
+      {
+        "question": "Why do pivot levels actually work?",
+        "answer": "Because thousands of traders use the exact same formula, so everyone's staring at the same lines. They matter because the crowd agreed they matter."
+      },
+      {
+        "question": "How does the central pivot set my bias for the day?",
+        "answer": "Price above it, lean toward buying dips. Below it, lean toward selling rallies. One glance at which side of the central line you're on picks your team."
+      }
+    ]
+  },
+  {
+    "id": "s24",
+    "name": "50% Retracement Bounce",
+    "market": "Indices",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Intermediate",
+    "chartType": "retracement",
+    "scottTeaser": "Forget the fancy Fib stuff for a sec. The halfway-back level alone catches more bounces than anything.",
+    "scottExplanation": "This is Fibonacci's simpler, friendlier sibling. Take any decent move, up or down, and watch the halfway-back point — the 50% level. Funny thing is, price loves to pull back about halfway and then carry on in the original direction.\n\nIt's not even a true Fibonacci number, but it's the most reliable level in my experience. There's something about the halfway mark that feels fair to the market — a deep enough breather to shake out the weak hands, without breaking the trend.\n\nSo in an uptrend, you measure the last leg up, find the 50% pullback level, and wait for price to come back there and bounce. Honestly, if I could only use one retracement level, this would be it.",
+    "rules": [
+      "Identify a clear, strong move — a clean leg up or down.",
+      "Find the halfway-back point of that move, the 50% level.",
+      "Wait for price to pull back to roughly that level and show signs of bouncing.",
+      "Enter in the original trend's direction, stop a bit beyond the 50% mark."
+    ],
+    "scottTip": "If price barely pulls back at all — say only 30% — that's a sign of a really strong trend, and it may not give you the deep 50% entry. Don't sulk waiting for a perfect bounce that never comes. A shallow pullback is bullish news, not bad luck.",
+    "quizCards": [
+      {
+        "question": "What's special about the 50% level?",
+        "answer": "Price loves to pull back about halfway, then carry on in the original direction. It's not even a true Fib number, but it's the most reliable one I use."
+      },
+      {
+        "question": "Why does the halfway mark work so well?",
+        "answer": "It's a deep enough breather to shake out the weak hands without actually breaking the trend. Something about halfway just feels fair to the market."
+      },
+      {
+        "question": "What does a shallow pullback of only 30% tell me?",
+        "answer": "The trend's really strong — so strong it barely rests. It might not hand you the deep 50% entry. That's bullish news, not bad luck, so don't sulk."
+      }
+    ]
+  },
+  {
+    "id": "s25",
+    "name": "Breakaway Gap Momentum",
+    "market": "Stocks",
+    "timeframe": "Daily",
+    "difficulty": "Intermediate",
+    "chartType": "momentum",
+    "scottTeaser": "When a stock opens way above yesterday on big news, that gap isn't a fluke. It's a starting gun.",
+    "scottExplanation": "A gap is when a stock opens at a very different price from where it closed yesterday, leaving an empty space on the chart. Usually it's news — earnings, a big announcement, something that changed the story overnight.\n\nA breakaway gap is the powerful kind: price gaps up out of a range or base on heavy volume, breaking away from where it's been stuck. That's not noise, that's a genuine shift in what people think the stock's worth. The momentum often carries on for days.\n\nThe play is to ride that fresh momentum rather than bet against it. Beginners love to 'fade the gap' assuming it'll fill back in — and on the strong ones, that's a great way to get run over. Respect the gap; don't fight it. I learned that one the hard way.",
+    "rules": [
+      "Look for a stock gapping up out of a base or range, ideally on big volume and real news.",
+      "Confirm volume is well above normal — that's what separates a real move from a blip.",
+      "Enter with the momentum, not against it.",
+      "Use the bottom of the gap as your line in the sand — if price falls back into it, bail."
+    ],
+    "scottTip": "Volume is everything on gaps. A gap on huge volume is conviction and tends to keep going. A gap on weak volume often fizzles and fills back in. Always glance at the volume bar before you trust the gap.",
+    "quizCards": [
+      {
+        "question": "What is a breakaway gap?",
+        "answer": "Price gapping up out of a range or base on heavy volume, breaking away from where it's been stuck. A real shift in the stock's story, not noise."
+      },
+      {
+        "question": "Why is fading a strong gap dangerous?",
+        "answer": "Because betting it'll just fill back in ignores that the story genuinely changed overnight. On the strong ones you get run over by the momentum."
+      },
+      {
+        "question": "What's the one thing I always check on a gap?",
+        "answer": "Volume. Huge volume means conviction and the move tends to keep going. Weak volume often fizzles and fills. The volume bar tells you which gap it is."
+      }
+    ]
+  },
+  {
+    "id": "s26",
+    "name": "Price-EMA Crossover",
+    "market": "Crypto",
+    "timeframe": "15-min / 1-hour",
+    "difficulty": "Beginner",
+    "chartType": "crossover",
+    "scottTeaser": "The simplest crossover there is — just price versus one line. Perfect first strategy.",
+    "scottExplanation": "If two moving averages feels like one too many, here's the stripped-back version. You put a single EMA on the chart — an exponential moving average, which just reacts a bit faster to recent price — and you watch price itself cross it.\n\nWhen price closes above the EMA, the short-term mood has turned up, and you lean long. When price closes below it, the mood's turned down, and you stand aside or go short. That's the entire strategy. One line, one decision.\n\nI love handing this to absolute beginners. It teaches you the core idea behind every crossover strategy — fast thing versus slow thing — with the least possible clutter. Master this and the fancier versions just click.",
+    "rules": [
+      "Add a single EMA — a 20 or 21 is a good all-rounder.",
+      "Lean long when a candle closes above the EMA.",
+      "Lean short, or step aside, when a candle closes below the EMA.",
+      "Wait for the candle to actually close — don't act on a mid-candle poke across the line."
+    ],
+    "scottTip": "Use the closing price, not the wicks. Price will poke across the EMA and snap back constantly during a candle. Only a confirmed close on the other side counts. Patience over twitchiness, always.",
+    "quizCards": [
+      {
+        "question": "What makes this the simplest crossover strategy?",
+        "answer": "There's only one line. Instead of two averages crossing each other, you just watch price itself cross a single EMA. One line, one decision."
+      },
+      {
+        "question": "What's the long signal?",
+        "answer": "A candle closing above the EMA — the short-term mood has turned up. Close below and the mood's down, so you step aside or go short."
+      },
+      {
+        "question": "Why do I bang on about using the close?",
+        "answer": "Because price pokes across the line and snaps back all the time mid-candle. Only a confirmed close on the other side counts. Wicks lie, closes don't."
+      }
+    ]
+  },
+  {
+    "id": "s27",
+    "name": "Asian Range Breakout",
+    "market": "Forex",
+    "timeframe": "1-hour",
+    "difficulty": "Intermediate",
+    "chartType": "breakout",
+    "scottTeaser": "While most of the world sleeps, currencies coil into a tight box. I trade the break of that box.",
+    "scottExplanation": "The Asian trading session is usually the calm one for major currency pairs. Volume's lower, big moves are rare, and price tends to bunch up into a tight, quiet range over those hours. A neat little box, and one I keep a close eye on.\n\nThat box is the setup. When the busier London and US sessions roll in, the extra volume often shoves price clean out of the Asian range, and that break can kick off the day's real trend.\n\nSo you mark the high and low of the Asian session, then wait for price to break out of it as Europe wakes up. It's a close cousin of the London Breakout, just framed around that quiet overnight box specifically.",
+    "rules": [
+      "Mark the high and low of the quiet Asian session to define the box.",
+      "Wait for the busier sessions to open and price to break clearly out of the box.",
+      "Enter in the direction of the break, stop back inside the box.",
+      "Favour breaks that come with a pickup in volume and momentum, not a limp drift."
+    ],
+    "scottTip": "A really tight Asian range is a gift — it means a clean, well-defined box and usually a punchier breakout. A wide, sloppy overnight range gives you a fuzzy setup, so I'm much pickier on those days.",
+    "quizCards": [
+      {
+        "question": "Why does price form a tight range during the Asian session?",
+        "answer": "It's the calm session for the majors — lower volume, fewer big moves. With less money sloshing about, price just bunches into a quiet little box."
+      },
+      {
+        "question": "What triggers the breakout?",
+        "answer": "The busier London and US sessions opening. That fresh wave of volume often shoves price clean out of the overnight box and starts the day's trend."
+      },
+      {
+        "question": "What makes for a higher-quality setup here?",
+        "answer": "A really tight Asian range — a clean, well-defined box that usually gives a punchier break. Wide and sloppy overnight means a fuzzy setup, so be pickier."
+      }
+    ]
+  },
+  {
+    "id": "s28",
+    "name": "Sideways Channel Trade",
+    "market": "Indices",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Beginner",
+    "chartType": "range",
+    "scottTeaser": "Not every market is going somewhere. When it's stuck in a box, you can trade the box itself.",
+    "scottExplanation": "Markets only trend maybe a third of the time. The rest of it, price just bounces sideways between a floor and a ceiling — a channel. Beginners get bored and try to force trend trades in these conditions and get chopped to bits.\n\nThe smarter move is to trade the channel itself. You buy near the bottom of the box and sell near the top, back and forth, as long as the range holds. You're not predicting a big move — you're harvesting the chop.\n\nIt feels almost too simple, and that's fine. Recognising when the market is ranging, and switching to range tactics, is a genuine edge most beginners completely miss. Match your strategy to the conditions — that's the lesson I'd tattoo on every beginner if they'd let me.",
+    "rules": [
+      "Confirm price is ranging — a clear horizontal floor and ceiling, no real trend.",
+      "Buy near the bottom of the channel when price shows signs of turning up.",
+      "Sell near the top of the channel when price shows signs of turning down.",
+      "Set a stop just outside the channel — a clean break means the range game is over."
+    ],
+    "scottTip": "Don't get greedy and hold for a moonshot inside a range — take your profit near the opposite edge of the box. And the moment price breaks cleanly out, stop trading it as a range. The break changes everything.",
+    "quizCards": [
+      {
+        "question": "How often does the market actually trend?",
+        "answer": "Only about a third of the time. The rest of it price just bounces sideways in a box. Forcing trend trades the other two-thirds gets you chopped up."
+      },
+      {
+        "question": "How do I trade a sideways channel?",
+        "answer": "Buy near the bottom of the box, sell near the top, back and forth while the range holds. You're harvesting the chop, not predicting a big move."
+      },
+      {
+        "question": "Where's the hidden edge in this strategy?",
+        "answer": "Just recognising the market is ranging and switching tactics to suit. Most beginners miss that entirely and keep swinging trend tools in a box."
+      }
+    ]
+  },
+  {
+    "id": "s29",
+    "name": "Throwback Entry",
+    "market": "Indices",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Intermediate",
+    "chartType": "retracement",
+    "scottTeaser": "Missed the breakout? Don't chase it. Often it comes back to say hello — that's your second chance.",
+    "scottExplanation": "Here's a scenario I know far too well, and I bet you will too. Price breaks out of a level, you hesitate, and it takes off without you. Painful. But don't chase it up there — there's often a calmer way back in.\n\nAfter a breakout, price frequently drifts back down to retest the level it just broke. That old resistance ceiling it punched through often becomes a new support floor. That return move is the throwback, and it's a lovely low-risk second entry.\n\nYou wait for price to come back and tap the broken level from above, confirm it holds as new support, and enter there. You get in near the level, with a tight stop, instead of chasing the candle. Patience turns a missed trade into a great one.",
+    "rules": [
+      "Spot a clean breakout above a clear resistance level.",
+      "Don't chase. Wait for price to drift back down and retest that broken level.",
+      "Confirm the old resistance is now holding as new support — a bounce off it from above.",
+      "Enter on that bounce with a tight stop just below the level."
+    ],
+    "scottTip": "The classic move is 'old resistance becomes new support'. When a ceiling breaks and price comes back to lean on it as a floor, that flip is one of the most reliable patterns in the game. Learn to spot the role reversal.",
+    "quizCards": [
+      {
+        "question": "What is a throwback?",
+        "answer": "After a breakout, price drifting back to retest the level it just broke. That return move is your calm second chance to get in if you missed the first."
+      },
+      {
+        "question": "What happens to broken resistance in a throwback?",
+        "answer": "It often flips into new support. The ceiling price punched through becomes a floor it can lean on. Old resistance becomes new support — a classic."
+      },
+      {
+        "question": "Why is the throwback better than chasing the breakout?",
+        "answer": "You get in right at the level with a tight stop, instead of buying high and hoping. Patience turns a missed breakout into a low-risk, well-placed entry."
+      }
+    ]
+  },
+  {
+    "id": "s30",
+    "name": "Momentum Continuation",
+    "market": "Forex",
+    "timeframe": "15-min / 1-hour",
+    "difficulty": "Intermediate",
+    "chartType": "momentum",
+    "scottTeaser": "A strong move rarely stops in a straight line. It pauses, gathers itself, then goes again.",
+    "scottExplanation": "Strong moves tend to come in waves, not one clean push. Price surges, takes a short breather, then surges again in the same direction. The continuation play is about catching that second wave.\n\nThe trick is telling a healthy pause apart from a real reversal. A healthy pause is shallow and calm — price barely gives anything back and momentum stays pointed the same way. A reversal is deeper and angrier, with momentum genuinely flipping.\n\nSo you ride the first surge if you caught it, sit through a calm pause without panicking, and add or re-enter when price kicks off again. You're betting the crowd that drove the first move isn't done yet. Usually they aren't, and that's a bet I'm happy to make.",
+    "rules": [
+      "Identify a strong, clear surge in one direction with good momentum behind it.",
+      "Watch for a shallow, calm pause — not a deep, angry pullback.",
+      "Confirm momentum is still pointing the same way during the pause.",
+      "Enter as price breaks out of the pause and resumes the original move."
+    ],
+    "scottTip": "Volume and the size of the pullback are your tells. A small dip on light volume is just a breather — lean in. A big dip on heavy volume is the crowd actually leaving — back off. Read the pause before you trust it.",
+    "quizCards": [
+      {
+        "question": "Why do strong moves suit a continuation strategy?",
+        "answer": "Because they travel in waves, not one straight line. Price surges, breathes, then surges again the same way. You're catching that second wave."
+      },
+      {
+        "question": "How do I tell a healthy pause from a reversal?",
+        "answer": "A healthy pause is shallow and calm with momentum still pointed the same way. A reversal is deeper and angrier with momentum genuinely flipping over."
+      },
+      {
+        "question": "What do volume and pullback size tell me during the pause?",
+        "answer": "Small dip on light volume is just a breather, lean in. Big dip on heavy volume is the crowd leaving, back off. Read the pause before trusting it."
+      }
+    ]
+  },
+  {
+    "id": "s31",
+    "name": "Death Cross Short",
+    "market": "Stocks",
+    "timeframe": "Daily",
+    "difficulty": "Intermediate",
+    "chartType": "crossover",
+    "scottTeaser": "The dramatic evil twin of the Golden Cross. When these averages cross down, the mood has soured.",
+    "scottExplanation": "The Death Cross is the Golden Cross flipped upside down. The fast 50-day moving average crosses down below the slow 200-day. Scary name, and the headlines love it, but it's just a crossover telling you the longer-term trend has likely turned down.\n\nFor more experienced traders it can be a signal to short (betting price falls) or, at the very least, to get defensive and protect your gains. The big slow averages crossing carries weight because so many institutions watch them.\n\nA word of caution, because I'm always honest with you — by the time a Death Cross actually prints, a chunk of the fall has often already happened. It confirms a downtrend more than it predicts one. Useful, but don't treat it as a crystal ball.",
+    "rules": [
+      "Watch the 50-day and 200-day moving averages on the daily chart.",
+      "The signal is the 50-day crossing down below the 200-day.",
+      "Use it to consider shorts or to get defensive and protect existing positions.",
+      "Exit the short if the averages cross back up into a Golden Cross."
+    ],
+    "scottTip": "Don't blindly short the instant it crosses — price is often already stretched down and due a bounce by then. Wait for a pullback up toward the averages and short into that, rather than chasing the move that already happened.",
+    "quizCards": [
+      {
+        "question": "What exactly is a Death Cross?",
+        "answer": "The fast 50-day average crossing down below the slow 200-day. The Golden Cross flipped upside down — a cue the longer-term trend has likely turned down."
+      },
+      {
+        "question": "What's the honest limitation of the Death Cross?",
+        "answer": "It lags. By the time it prints, a chunk of the fall has already happened. It confirms a downtrend more than it predicts one — no crystal ball."
+      },
+      {
+        "question": "Why not just short the moment it crosses?",
+        "answer": "Price is often already stretched down and due a bounce. Better to wait for a pullback up toward the averages and short into that, not chase the drop."
+      }
+    ]
+  },
+  {
+    "id": "s32",
+    "name": "Volume Spike Breakout",
+    "market": "Stocks",
+    "timeframe": "5-min / 15-min",
+    "difficulty": "Advanced",
+    "chartType": "breakout",
+    "scottTeaser": "Price tells you what's happening. Volume tells you whether to believe it. This one trades the believable breaks.",
+    "scottExplanation": "Here's a hard truth that took me years to really feel — most breakouts fail. Price pokes above a level, sucks people in, then collapses back. The thing that separates a real breakout from a trap is volume.\n\nVolume is the number of shares traded — basically how many people showed up. A breakout on a huge spike in volume means real conviction, a genuine flood of buyers. A breakout on quiet volume is often just a few traders nudging price into a trap.\n\nSo this strategy only takes breakouts that come with a clear volume spike, well above the recent average. You're using volume as a lie detector for price. It's an advanced read because it takes practice to judge what counts as a real spike versus normal noise.",
+    "rules": [
+      "Identify a key level price is pressing against — a clear ceiling or floor.",
+      "Only take the breakout if it comes with a volume spike well above the recent average.",
+      "Skip breakouts on weak or average volume — treat them as likely traps.",
+      "Enter with the break, stop back inside the level in case it fails anyway."
+    ],
+    "scottTip": "Compare the breakout candle's volume to the last 20 or so bars, not just the one before it. You're hunting for an obvious, stands-out spike — if you have to squint to decide whether volume is high, it probably isn't.",
+    "quizCards": [
+      {
+        "question": "Why do I call volume a lie detector for price?",
+        "answer": "Because most breakouts are traps. A break on a big volume spike means real buyers showed up. A break on quiet volume is often a few traders faking it."
+      },
+      {
+        "question": "What separates a real breakout from a trap here?",
+        "answer": "A clear volume spike well above the recent average. Conviction shows up as a flood of trading. Weak volume on a break means I leave it alone."
+      },
+      {
+        "question": "How should I judge whether volume really spiked?",
+        "answer": "Compare the breakout bar to the last 20 or so, not just the previous one. If you have to squint to call it high, it isn't. Real spikes stand out."
+      }
+    ]
+  },
+  {
+    "id": "s33",
+    "name": "Mean Reversion",
+    "market": "Stocks",
+    "timeframe": "1-hour / Daily",
+    "difficulty": "Advanced",
+    "chartType": "range",
+    "scottTeaser": "Stretch a rubber band too far and it snaps back. This whole strategy is built on that one idea.",
+    "scottExplanation": "Mean reversion is the opposite mindset to trend following, and it messes with beginners' heads. The idea is that price tends to drift back toward its average over time. When it stretches way too far from that average, it often snaps back.\n\nSo instead of buying strength, you're buying weakness — when price has dropped well below its mean and looks overstretched, you bet on a bounce back toward normal. It feels deeply counterintuitive, which is exactly why it's an advanced strategy.\n\nThe danger is obvious — sometimes price stretches far because the world genuinely changed, and it never reverts. So this lives and dies on strict risk control. You're playing the odds of a snap-back, and you must accept the times it just keeps falling. No ego allowed — and I mean that.",
+    "rules": [
+      "Identify a stable market that tends to revert, not one trending hard in one direction.",
+      "Measure how far price has stretched from its average — wait for an extreme.",
+      "Enter against the stretch, betting on a snap back toward the mean.",
+      "Use tight, non-negotiable stops — when reversion fails, it can fail badly."
+    ],
+    "scottTip": "Never marry a mean-reversion trade. Your edge is the average bounce, but a handful will just keep going and try to ruin you. The discipline to take the stop without arguing is the entire skill. Lose the ego or lose the account.",
+    "quizCards": [
+      {
+        "question": "What's the core idea of mean reversion?",
+        "answer": "Price tends to drift back to its average. Stretch too far from the mean and it often snaps back. You're betting on the rubber band, not the trend."
+      },
+      {
+        "question": "Why is mean reversion an advanced strategy?",
+        "answer": "Because you're buying weakness and selling strength — the opposite of instinct. And sometimes price stretches far because the world genuinely changed and never reverts."
+      },
+      {
+        "question": "What's the one non-negotiable with this strategy?",
+        "answer": "Strict stops, taken without arguing. Most trades snap back, but a few just keep going and try to ruin you. Lose the ego or lose the account."
+      }
+    ]
+  },
+  {
+    "id": "s34",
+    "name": "Fib Golden Zone",
+    "market": "Forex",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Advanced",
+    "chartType": "retracement",
+    "scottTeaser": "The sweet spot between two Fib levels where the best pullback entries tend to hide. My favourite pocket.",
+    "scottExplanation": "Once you're comfortable with Fibonacci retracements, you can get pickier about where you enter. The golden zone is my name for that deeper pullback pocket — roughly the 61.8% to 78.6% band — where the really high-quality entries tend to hide.\n\nThe thinking is that the shallow pullbacks to 38% get a lot of fake bounces, but a pullback into that deeper golden zone has shaken out the weak hands and offers a better risk-to-reward entry, closer to the start of the move.\n\nThis is an advanced refinement, not a beginner tool. You're being patient and selective, passing on shallow pullbacks to wait for price to dig into that sweeter, deeper pocket before committing. Fewer trades, better ones.",
+    "rules": [
+      "Draw your Fib retracement across a clear, strong move.",
+      "Focus on the deeper golden zone — roughly the 61.8% to 78.6% region.",
+      "Pass on shallow pullbacks and wait for price to reach that deeper pocket.",
+      "Enter on a bounce within the zone, with a tight stop just beyond the 78.6% level."
+    ],
+    "scottTip": "The beauty of the deep golden zone is the tight stop. Because you're entering close to the start of the move, your stop just beyond it is small, which makes the risk-to-reward gorgeous when the trend resumes. Deeper entry, tighter risk.",
+    "quizCards": [
+      {
+        "question": "What is the Fib golden zone?",
+        "answer": "The deeper pullback pocket, roughly the 61.8% to 78.6% region. Instead of taking any bounce, you wait for price to dig into that sweeter, deeper area."
+      },
+      {
+        "question": "Why prefer the deep zone over a shallow 38% pullback?",
+        "answer": "Shallow pullbacks throw a lot of fake bounces. A deeper pullback shakes out the weak hands and gets you in closer to the move's start with better reward."
+      },
+      {
+        "question": "What's the hidden bonus of entering deep in the zone?",
+        "answer": "A tight stop. You're close to the start of the move, so your stop just beyond the zone is small — and that makes the risk-to-reward gorgeous."
+      }
+    ]
+  },
+  {
+    "id": "s35",
+    "name": "News Momentum",
+    "market": "Crypto",
+    "timeframe": "1-min / 5-min",
+    "difficulty": "Advanced",
+    "chartType": "momentum",
+    "scottTeaser": "When real news drops, crypto moves fast and hard. Thrilling, dangerous, not for your first week.",
+    "scottExplanation": "Crypto runs 24/7 and reacts to news almost instantly. A big headline — a regulation, a hack, a major listing — can rip price 10% in minutes. This strategy is about riding that initial surge of momentum the moment real news lands.\n\nLet me be straight with you, because this one's genuinely risky. Moves are violent, spreads blow out (the gap between buy and sell price widens), and it's incredibly easy to get caught the wrong way. This is firmly an advanced play.\n\nThe edge is reacting fast and clean — confirming the news is real and significant, jumping in with the momentum, and getting out quickly with a plan. You are not investing here, you're scalping a burst of chaos. Tiny size, tight rules, zero hesitation.",
+    "rules": [
+      "Only act on genuinely significant, confirmed news — not rumours or vague chatter.",
+      "Enter quickly in the direction of the surge, with deliberately small size.",
+      "Have your exit decided before you enter — both your profit target and your bail-out.",
+      "Get out fast. This is a quick scalp of chaos, not a position to nurse."
+    ],
+    "scottTip": "Use small position size here, full stop. The moves are huge, so even a tiny position can pay well, and the violence means a normal-sized one can hurt badly. Size down so the chaos can't seriously wound you.",
+    "quizCards": [
+      {
+        "question": "Why does crypto suit a news momentum play?",
+        "answer": "It runs 24/7 and reacts almost instantly. A big headline can rip price 10% in minutes, and that violent initial surge is exactly what you're riding."
+      },
+      {
+        "question": "Why is this firmly an advanced strategy?",
+        "answer": "The moves are violent, spreads blow out, and it's dead easy to get caught the wrong way. It's scalping chaos, not investing. No place for week one."
+      },
+      {
+        "question": "What's the golden rule for position size here?",
+        "answer": "Small, full stop. The moves are so big that tiny size still pays, and the violence means a normal size can hurt badly. Size down so chaos can't wound you."
+      }
+    ]
+  },
+  {
+    "id": "s36",
+    "name": "Guppy Multiple MA",
+    "market": "Forex",
+    "timeframe": "4-hour / Daily",
+    "difficulty": "Advanced",
+    "chartType": "crossover",
+    "scottTeaser": "A whole bundle of averages that shows you the short-term crowd versus the long-term crowd at a glance.",
+    "scottExplanation": "The Guppy, properly the GMMA, stacks two bundles of moving averages on your chart. A short-term group of fast averages represents the traders — the quick, jumpy money. A long-term group of slow averages represents the investors — the steady, patient money.\n\nThe genius is watching how the two bundles interact. When the fast trader group pulls cleanly away from the slow investor group, both fanning the same way, you've got strong agreement and a healthy trend. When the bundles compress and tangle, the two crowds disagree and the trend's in doubt.\n\nIt's an advanced read because you're interpreting the relationship between the groups, not waiting for one tidy cross. With practice — and I've had plenty — you can spot a trend weakening, or a strong one confirming, well before a simple crossover would tell you.",
+    "rules": [
+      "Add the two Guppy bundles — a fast short-term group and a slow long-term group.",
+      "Look for the fast group pulling away from the slow group, both fanning the same direction.",
+      "Treat wide separation between the groups as a strong, confirmed trend.",
+      "Treat compression and tangling of the groups as a warning the trend is weakening."
+    ],
+    "scottTip": "Watch the long-term bundle for the real story. If price dips but that slow investor group stays calm and fanned, the trend's probably fine and it's just a pullback. If the slow group starts tangling, the big money's losing faith — pay attention.",
+    "quizCards": [
+      {
+        "question": "What do the two Guppy bundles represent?",
+        "answer": "The fast short-term group is the traders, the jumpy quick money. The slow long-term group is the investors, the steady patient money. Two crowds, one chart."
+      },
+      {
+        "question": "What does wide separation between the bundles mean?",
+        "answer": "Strong agreement and a healthy trend — both crowds fanning the same way. When the bundles compress and tangle instead, the two crowds disagree and the trend's in doubt."
+      },
+      {
+        "question": "Which bundle tells the real story on a dip?",
+        "answer": "The long-term one. If the slow investor group stays calm and fanned through a dip, it's just a pullback. If it starts tangling, the big money's losing faith."
+      }
+    ]
+  },
+  {
+    "id": "s37",
+    "name": "Resistance Breakout Retest",
+    "market": "Forex",
+    "timeframe": "1-hour / 4-hour",
+    "difficulty": "Intermediate",
+    "chartType": "breakout",
+    "scottTeaser": "The patient trader's breakout. Skip the messy first pop and buy the calm, confirmed comeback.",
+    "scottExplanation": "Plenty of traders pile into a breakout the instant price clears resistance, and plenty of them get burned by fake-outs. This is the disciplined version that filters most of those traps out.\n\nInstead of buying the first break, you wait. Price clears the resistance level, then you let it come back and retest that level from above. If the old resistance now holds as fresh support, the breakout was real, and you enter on that confirmed retest.\n\nYes, you sometimes miss a runner that never looks back. That's the trade-off. But the breakouts that do retest and hold give you a far cleaner entry with a tighter stop, and you sidestep most of the fakes. For a lot of beginners, and for me most days, that swap is well worth it.",
+    "rules": [
+      "Wait for price to break cleanly above a clear resistance level.",
+      "Don't buy the first pop — let price come back and retest the broken level.",
+      "Confirm the old resistance now holds as new support on the retest.",
+      "Enter on that hold, with a tight stop just below the level."
+    ],
+    "scottTip": "Set a price alert at the broken level instead of staring at the screen waiting. You don't need to babysit the first breakout — you only care if and when price comes back to retest. Let the alert do the watching for you.",
+    "quizCards": [
+      {
+        "question": "How is this different from a normal breakout entry?",
+        "answer": "You skip the messy first pop. Instead you wait for price to come back and retest the broken level, and only buy if it holds. Patience over FOMO."
+      },
+      {
+        "question": "What confirms the breakout was real?",
+        "answer": "The old resistance holding as new support on the retest. If price comes back, leans on the level, and bounces, the break was genuine — that's your entry."
+      },
+      {
+        "question": "What's the trade-off with waiting for the retest?",
+        "answer": "You'll miss the odd runner that never looks back. But the ones that do retest give you a cleaner entry, tighter stop, and far fewer fake-outs."
+      }
+    ]
+  },
+  {
+    "id": "s38",
+    "name": "Grid Trading",
+    "market": "Crypto",
+    "timeframe": "15-min / 1-hour",
+    "difficulty": "Advanced",
+    "chartType": "range",
+    "scottTeaser": "Place a ladder of orders and let a choppy market pay you as it bounces up and down the rungs.",
+    "scottExplanation": "Grid trading is a clever way to make a sideways, choppy market actually work for you. You set a ladder of buy and sell orders at regular price intervals — the grid — above and below the current price.\n\nAs price wiggles up and down within a range, it keeps triggering your orders. You buy a rung lower, sell a rung higher, over and over, banking small profits from the chop. It's almost mechanical, and people often automate it with bots, which is why it's popular in crypto.\n\nNow the honest warning, because this is firmly advanced — a grid is lovely in a range and dangerous in a trend. If price breaks out and runs hard one way, you can end up holding a stack of losing orders. You must define your boundaries and have a hard exit if price leaves the range. I can't stress that enough.",
+    "rules": [
+      "Pick a market that's clearly ranging, with a defined floor and ceiling.",
+      "Set a ladder of buy and sell orders at regular intervals across the range.",
+      "Let price bounce through the grid, banking small profits on each up-and-down swing.",
+      "Define hard upper and lower boundaries — if price breaks out, shut the grid down."
+    ],
+    "scottTip": "A grid's worst enemy is a strong trend. Always set boundaries where you'll kill the whole thing if price breaks out and runs. Never run an unbounded grid hoping it comes back — that's how a tidy strategy quietly blows up an account.",
+    "quizCards": [
+      {
+        "question": "How does grid trading make money?",
+        "answer": "You set a ladder of buy and sell orders across a range. As price wiggles up and down it triggers them — buy low rung, sell high rung — banking the chop."
+      },
+      {
+        "question": "Why is grid trading suited to crypto?",
+        "answer": "It's mechanical and easy to automate with bots, and crypto's choppy 24/7 ranges give the grid plenty of up-and-down swings to feed on."
+      },
+      {
+        "question": "What's the big danger with a grid?",
+        "answer": "A strong trend. If price breaks out and runs one way you're left holding a stack of losers. You must set hard boundaries and kill the grid on a breakout."
+      }
+    ]
+  },
+  {
+    "id": "s39",
+    "name": "Gartley Pattern",
+    "market": "Forex",
+    "timeframe": "4-hour / Daily",
+    "difficulty": "Advanced",
+    "chartType": "retracement",
+    "scottTeaser": "A precise, geometric pattern with rules to the decimal. Fiddly, but a thing of beauty when it lands.",
+    "scottExplanation": "The Gartley is a so-called harmonic pattern — a specific shape made of several legs that must hit precise Fibonacci ratios. It looks a bit like an M or a W with strict proportions. When the legs line up to the right percentages, it points to a high-probability turning point.\n\nWhat I like is the precision. There's no hand-waving. Each leg has to retrace a defined amount, and if the proportions don't fit, it simply isn't a Gartley and you pass. The rules keep you honest.\n\nBut let me be clear — this is properly advanced. You have to measure carefully, the valid patterns are rare, and it takes real screen time to spot them and trust them. It's not where you start. It's something to grow into once the basics are second nature.",
+    "rules": [
+      "Learn the leg structure — the pattern's points must hit specific Fibonacci retracement ratios.",
+      "Only call it a Gartley if the proportions actually fit. Close enough isn't good enough.",
+      "Enter at the completion point where the final leg hits its required ratio.",
+      "Place a tight stop just beyond that completion point — if it fails, it fails fast."
+    ],
+    "scottTip": "Use a tool that auto-detects and measures harmonic patterns when you're learning. Eyeballing the ratios is how beginners talk themselves into patterns that aren't really there. Let the software check the maths until your eye is trained.",
+    "quizCards": [
+      {
+        "question": "What kind of pattern is the Gartley?",
+        "answer": "A harmonic pattern — a specific shape of several legs that must hit precise Fibonacci ratios. When the proportions line up, it flags a likely turning point."
+      },
+      {
+        "question": "What keeps you honest with a Gartley?",
+        "answer": "The strict ratios. Each leg has to retrace a defined amount. If the proportions don't fit, it simply isn't a Gartley and you pass. No hand-waving."
+      },
+      {
+        "question": "Why is the Gartley not a beginner strategy?",
+        "answer": "Valid patterns are rare, the measuring is fussy, and it takes real screen time to spot and trust them. It's something to grow into, not where you start."
+      }
+    ]
+  },
+  {
+    "id": "s40",
+    "name": "Relative Strength Rotation",
+    "market": "Stocks",
+    "timeframe": "Daily / Weekly",
+    "difficulty": "Advanced",
+    "chartType": "momentum",
+    "scottTeaser": "Stop hunting one hot stock. Back the strongest horses in the race and swap as the leaders change.",
+    "scottExplanation": "This one zooms out from single trades to the whole portfolio mindset I trade with. Relative strength just means comparing things to each other and backing the strongest. Not which stock went up, but which went up the most versus its peers.\n\nThe rotation idea is to hold the current leaders — the strongest sectors or stocks — and periodically rotate your money out of ones that are weakening and into ones that are taking over. You're always trying to own the strongest horses in the race, and you swap riders as the leaders change.\n\nIt's an advanced, big-picture approach because you're ranking and comparing lots of things and rebalancing over time, not just timing one entry. But the principle is powerful and timeless — money flows toward strength, so follow the flow instead of fishing for bargains in the weak names.",
+    "rules": [
+      "Compare a basket of stocks or sectors and rank them by relative strength.",
+      "Hold the strongest performers — the ones leading versus their peers.",
+      "Periodically rotate out of names that are weakening in the rankings.",
+      "Rotate that money into names climbing the rankings and taking the lead."
+    ],
+    "scottTip": "Resist the urge to bottom-fish the weakest names hoping they'll turn around. Relative strength works precisely because you back winners, not laggards. Money flows to strength — your job is to follow it, not bet against it.",
+    "quizCards": [
+      {
+        "question": "What does relative strength actually compare?",
+        "answer": "Things against each other, to back the strongest. Not which stock went up, but which went up the most versus its peers. Strength is relative, not absolute."
+      },
+      {
+        "question": "What's the rotation part of the strategy?",
+        "answer": "You hold the current leaders and periodically move money out of weakening names into ones taking over. Always owning the strongest horses, swapping as leaders change."
+      },
+      {
+        "question": "Why does backing winners beat bottom-fishing here?",
+        "answer": "Because money flows toward strength, and relative strength rides that flow. Fishing for bargains in the weak names bets against the current. Follow the money."
+      }
+    ]
+  }
+]
